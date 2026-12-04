@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- CountUp -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.6.2/countUp.umd.js"></script>
+
+    <!-- Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- header -->
+    <header>
+        <div class="inner header_wrap">
+            <div class="logo">PORTFOLIO</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Portfolio</a></li>
+                    <li><a href="#artwork">Artwork</a></li>
+                </ul>
+            </nav>
+            <div class="contact-btn">Contact</div>
+            <div class="menu-toggle" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- mobile nav -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-close-btn" id="mobile-close-btn">X</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Portfolio</a></li>
+            <li><a href="#artwork">Artwork</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- main banner 영상 -->
+    <main>
+        <section class="main_banner">
+            <video class="bg_video" autoplay muted loop playsinline>
+                <source src="" type="video/mp4">
+            </video>
+
+            <div class="banner_content inner">
+                <div class="stats">
+                    <div class="stat">
+                        <strong data-target="95">0</strong>
+                        <p>Design Tool</p>
+                    </div>
+                    <div class="stat">
+                        <strong data-target="90">0</strong>
+                        <p>Figma</p>
+                    </div>
+                    <div class="stat">
+                        <strong data-target="80">0</strong>
+                        <p>Html/CSS/JS</p>
+                    </div>
+                    <div class="stat">
+                        <strong data-target="90">0</strong>
+                        <p>Motion</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="container">
+
+        <!-- About -->
+        <section id="about" data-aos="fade-up">
+            <div class="inner">
+                <div class="grid-2">
+                    <div class="reveal">
+                        <div class="about-me">
+                            <!-- 본인 사진 및 이미지 넣는 곳 -->
+                        </div>
+                        <h2 class="about-title">안녕하세요,<br>성장을 즐기는 디자이너입니다.</h2>
+                        <p class="about-desc">
+                            트렌드를 쫓기보다 사용자의 행동 뒤에 숨겨진 '이유'를 찾는 데 집중합니다.
+                            신입으로서의 유연한 사고방식과 빠르게 습득하는 학습력을 무기로 어제보다 더 나은 디자인을 만듭니다.
+                        </p>
+                    </div>
+                    <div class="about-cards reveal" style="transition-delay: 0.2s;">
+                        <div class="info-card">
+                            <h3><span class="card-num">01</span> My Vision</h3>
+                            <p>데이터와 직관의 균형을 맞추며, 비즈니스 목표와 유저 니즈를 동시에 충족시키는 디자인을 연구합니다.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3><span class="card-num">02</span> Hard Skills</h3>
+                            <p>Figma, Adobe Creative Suite, HTML/CSS, JavaScript에 대한 깊은 이해를 바탕으로 협업 효율을 극대화합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 프로젝트 -->
+        <section id="projects">
+            <div class="inner">
+                <div class="title">
+                    <h1>Branding</h1>
+                </div>
+
+                <div class="project-list">
+                    <!-- Project 1 -->
+                    <div class="project-item reveal" data-aos="fade-right">
+                        <div class="project-thumb">
+                            <div class="thumb-inner">
+                                <!-- 프로젝트 썸네일 이미지 -->
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span>APP DESIGN / 2024</span>
+                            <h3>운동 습관 형성 서비스<br>'HABIT'</h3>
+                            <p>사용자의 이탈률이 높은 초기 7일에 집중하여, 게이미피케이션 요소를 도입해 유지율을 35% 향상시키는 UI 전략을 설계했습니다.</p>
+                            <a href="#" class="btn-view">
+                                View Case Study
+                                <div class="arrow-button">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-item reverse reveal" data-aos="fade-left">
+                        <div class="project-info">
+                            <span>WEB DESIGN / 2023</span>
+                            <h3>친환경 커머스<br>'GREEN WAVE'</h3>
+                            <p>복잡한 정보 구조를 단순화하여 탄소 배출량 정보를 직관적으로 시각화하는 인포그래픽 중심의 웹 레이아웃을 기획했습니다.</p>
+                            <a href="#" class="btn-view">
+                                View Case Study
+                                <div class="arrow-button">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="project-thumb">
+                            <div class="thumb-inner">
+                                <!-- 프로젝트 썸네일 이미지 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 아트워크 -->
+        <section id="artwork">
+            <div class="inner">
+                <!-- title -->
+                <div class="title">
+                    <h1>Artwork</h1>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div class="portfolio-grid" data-aos="fade-up">
+
+                    <!-- Item 1: Clyc -->
+                    <a href="#" class="portfolio-item">
+                        <div class="card-visual" style="background: #f4f4f5;">
+                            <!-- 아트웍 이미지 -->
+                        </div>
+                        <div class="card-info">
+                            <div class="info-text">
+                                <h3>Artwork01</h3>
+                                <p>Artwork</p>
+                            </div>
+                            <div class="arrow-button">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 2: Hydra -->
+                    <a href="#" class="portfolio-item">
+                        <div class="card-visual" style="background: #f4f4f5;">
+                            <!-- 아트웍 이미지 -->
+                        </div>
+                        <div class="card-info">
+                            <div class="info-text">
+                                <h3>Artwork02</h3>
+                                <p>Artwork</p>
+                            </div>
+                            <div class="arrow-button">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 3: Kayak -->
+                    <a href="#" class="portfolio-item">
+                        <div class="card-visual" style="background: #f4f4f5;">
+                            <!-- 아트웍 이미지 -->
+                        </div>
+                        <div class="card-info">
+                            <div class="info-text">
+                                <h3>Artwork03</h3>
+                                <p>Artwork</p>
+                            </div>
+                            <div class="arrow-button">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 4: Logotypes & Marks -->
+                    <a href="#" class="portfolio-item">
+                        <div class="card-visual" style="background: #f4f4f5;">
+                            <!-- 아트웍 이미지 -->
+                        </div>
+                        <div class="card-info">
+                            <div class="info-text">
+                                <h3>Artwork04</h3>
+                                <p>Artwork</p>
+                            </div>
+                            <div class="arrow-button">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 5: Project 05 -->
+                    <a href="#" class="portfolio-item">
+                        <div class="card-visual" style="background: #f4f4f5;">
+                            <!-- 아트웍 이미지 -->
+                        </div>
+                        <div class="card-info">
+                            <div class="info-text">
+                                <h3>Artwork05</h3>
+                                <p>Artwork</p>
+                            </div>
+                            <div class="arrow-button">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 6: Project 06 -->
+                    <a href="#" class="portfolio-item">
+                        <div class="card-visual" style="background: #f4f4f5;">
+                            <!-- 아트웍 이미지 -->
+                        </div>
+                        <div class="card-info">
+                            <div class="info-text">
+                                <h3>Artwork06</h3>
+                                <p>Artwork</p>
+                            </div>
+                            <div class="arrow-button">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- 비디오 모달 -->
+        <div id="videoModal">
+            <div class="modal-body" id="modalContainer">
+                <div class="btn-close" onclick="closeModal()">CLOSE ×</div>
+                <div id="videoPlayerArea"></div>
+            </div>
+        </div>
+
+        <!-- 1. 쇼츠 슬라이더 -->
+        <section class="slider-section">
+            <div class="inner">
+                <div class="slider-header">
+                    <h3>Short-form</h3>
+                    <p>Vertical creative works.</p>
+                </div>
+
+                <div class="swiper shortsSwiper" data-aos="fade-up">
+                    <div class="swiper-wrapper">
+                        <!-- 
+                         data-video-url: 유튜브 주소 혹은 파일 경로
+                         data-video-type: 'vertical' (세로) 또는 'horizontal' (가로) 
+                    -->
+                        <div class="swiper-slide video-card" data-video-url="./video/15612312_2160_3840_30fps.mp4"
+                            data-video-type="vertical">
+                            <div class="thumbnail-box aspect-shorts">
+                                <div class="play-overlay">
+                                    <div class="play-circle shorts-play">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <h4 class="card-title">Modern Motion</h4>
+                                <p class="card-desc">Motion, Edit</p>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide video-card" data-video-url="" data-video-type="vertical">
+                            <div class="thumbnail-box aspect-shorts">
+                                <div class="play-overlay">
+                                    <div class="play-circle shorts-play">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <h4 class="card-title">Branding Clip</h4>
+                                <p class="card-desc">Direction</p>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide video-card" data-video-url="" data-video-type="vertical">
+                            <div class="thumbnail-box aspect-shorts">
+                                <div class="play-overlay">
+                                    <div class="play-circle shorts-play">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <h4 class="card-title">Direct File</h4>
+                                <p class="card-desc">MP4 Video</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 일반 영상 슬라이더 -->
+        <section class="slider-section">
+            <div class="inner">
+                <div class="slider-header">
+                    <h3>Featured Works</h3>
+                    <p>Main production projects.</p>
+                </div>
+
+                <div class="swiper videoSwiper" data-aos="fade-up">
+                    <div class="swiper-wrapper">
+                        <!-- 가로 카드 01 -->
+                        <div class="swiper-slide video-card"
+                            data-video-url="https://youtu.be/BtLYNJbdb94?si=LVCiSz7PKPeory8T"
+                            data-video-type="horizontal">
+                            <div class="thumbnail-box aspect-wide">
+                                <div class="play-overlay">
+                                    <div class="play-circle wide-play">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <h4 class="card-title">2024 Global Campaign</h4>
+                                <p class="card-desc">Directed the entire process from planning to final mastering.</p>
+                            </div>
+                        </div>
+
+                        <!-- 가로 카드 02 -->
+                        <div class="swiper-slide video-card" data-video-url="./video/20063220-uhd_3840_2160_24fps.mp4"
+                            data-video-type="horizontal">
+                            <div class="thumbnail-box aspect-wide">
+                                <div class="play-overlay">
+                                    <div class="play-circle wide-play">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <h4 class="card-title">Cinematic Visualizer</h4>
+                                <p class="card-desc">Experimental visual implementation and sound design.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="inner">
+            <p class="contact-sub">LET’S BUILD SOMETHING GREAT</p>
+            <h2 class="contact-title">새로운 시작, 함께할까요?</span></h2>
+            <a href="mailto:designer@example.com" class="btn-contact">
+                <span>Contact</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="inner">
+            <p>Copyright © 2026 All rights reserved. THANK YOU FOR WATCHING.</p>
+            <p>Always Open to New Ideas.</p>
+        </div>
+    </footer>
+
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <!-- js -->
+    <script src="js/script.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
